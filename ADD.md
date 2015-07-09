@@ -3,28 +3,49 @@
 #Welcome to the Hackathon wiki!
 -------------------------------
 
+google survey - https://docs.google.com/forms/d/1H7XW10QdnCPWP0Npu91RAzlIeMs7Pp2_EBWj_d4OMwQ/viewform?usp=send_form
+
 This serves for project notes and visualization
 
 #Objective
-Short description, objective of the app, very clear
+T1: Let's you find and track hackathons so you never miss one.
+
+T3: Display all the relevant hackathons to you on map, either around you or global, keep track them so you never miss one, see what hackathons are your friends going to, join them and have fun!
 
 
 #Audience
-Target audience, this is what shapes the app most, define it and model their expectations
+
+Every code geek, nerd and tech related person that wants to get in or already is in the hackathon scene. Virtually anyone but mostly coders, hackathon organizers and sponsors.
+
+**age** - all categories
+**interests** - programming, design, ux, social networking, computer science, you get it
+**circumstances** - you are new to the city and you want go to the nearest hackathon? you want people to know about your hackathon? sure, you can create/add yours. You want to see what hackathons are your friends going to? just open the app. Can't find a hackathon to go to? easy as that. Are there any other worthwhile hackathons than the one I plan on going to? You don't want to spend hours googling for info? Etc.. I'll add more later
 
 
 #Experience
 What do I want the user to experience?
 
+The ease of finding the nearest and most relevant hackathon(s) and not having to worry about missing it, at the same time getting together with their friends which makes them have more fun and enables them to find teams. 
 
 #Technical
-All technicalities that define the process of creation of the project
 
 * External Services
-Dependencies, frameworks I'll need use
+
+**APIs** - Mapkit, Parse, Github/FB/Twitter/Linkedin/etc.., Kimono.com, New Relic (maybe), Bond, ConvenienceKit, something with json and probably AFNetworking if there isn't a better framework for it, https://cocoapods.org/pods/ObjectMapper maybe this one, looks great.
 
 * Screens
-?
+
+Map screen - local display of hackathons
+Upcoming h. screen - list of hackathons you plan on attending
+Profile screen - skills/programming languages
+Search screen - find friends
+Hackathon info screen
+create hackathon screen
+login screen
+share screen
+import friends screen? 
+
+
 
 * View/View Controllers/Classes
 
@@ -58,4 +79,3 @@ Focus on getting feedback, define the MVP version of app and start developing
 
 
 * week 8 
-
